@@ -21,14 +21,18 @@ Then open <http://localhost:8000> in your browser. Press `Ctrl+C` in the termina
 ## How to play
 
 - Move with the arrow keys or **W A S D**. On a touch screen, use the on-screen direction pad.
+- The middle-row tunnel wraps you from one side of the maze to the other.
 - Collect the small dots for 10 points each.
-- Collect a glowing corner token to freeze the chasers for 10 seconds. During that time, collisions do not cost a life, and the chasers return to their home positions.
-- Clear the dots to advance. The maze refills and the chasers get faster each level.
+- Collect a glowing corner token to make chasers flee and become edible for 10 seconds. Eating a chaser returns it to its home corner and keeps it out for 10 seconds.
+- Use **Shoot** (or the space bar) once per level. A hit sends a chaser to its home corner and stuns it for 3 seconds. The shot is consumed even if it misses.
+- Clear the dots to advance. The maze refills, your shot renews, and the chasers get faster each level.
 - You have three lives. Reset at any time with **Reset game**.
 
 ## Settings
 
-- **Number of chasers:** 1–6. Each chaser stays in its own patrol zone; three chasers get three separate lanes.
+- **Number of chasers:** 1–6.
+- **Chaser behavior:** keep chasers in evenly divided patrol zones, or let them all pursue you across the maze. With three chasers, zone mode uses three separate lanes.
+- **Chase difficulty:** adjusts how often chasers choose the best route or escape path.
 - **Your speed** and **Chaser speed:** adjustable sliders.
 - **Maze design:** Classic, Mirror, Upside-down, or Mirror + upside-down.
 - **Maze color:** choose the wall color.
