@@ -33,6 +33,7 @@ Then open <http://localhost:8000> in your browser. Press `Ctrl+C` in the termina
 - **Number of chasers:** 1–6.
 - **Chaser behavior:** keep chasers in evenly divided patrol zones, or let them all pursue you across the maze. With three chasers, zone mode uses three separate lanes.
 - **Chase difficulty:** adjusts pursuit accuracy from Easy to Expert. During power mode, every chaser always tries to flee.
+- **Player avatar:** Pac-Man, a rocket ship, or an animated running stick figure. Your choice is saved in this browser.
 - **Your speed** and **Chaser speed:** adjustable sliders.
 - **Maze design:** Classic, Mirror, Upside-down, or Mirror + upside-down.
 - **Maze color:** choose the wall color.
