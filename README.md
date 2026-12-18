@@ -1,6 +1,6 @@
 # Maze Chomp
 
-A self-contained arcade maze game built with HTML, CSS, and vanilla JavaScript. Choose a first-person corridor view or a classic overhead third-person view. The first-person view has taller barriers, a wider field of view, and a local map showing your direction and nearby chasers. Camera and avatar turns ease smoothly when you change direction. It runs in a modern browser without package installs or a build step.
+A self-contained arcade maze game built with HTML, CSS, and vanilla JavaScript. Choose a first-person corridor view or a classic overhead third-person view. The first-person view has taller barriers, a wider field of view, and a local map showing your direction and nearby chasers. Camera and avatar turns ease smoothly when you change direction, then movement resumes after the turn settles. The default player speed is set lower for more deliberate steering. It runs in a modern browser without package installs or a build step.
 
 ## Run it on your device
 
