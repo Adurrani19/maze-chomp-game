@@ -1,50 +1,49 @@
 # Maze Chomp
 
-A self-contained arcade maze game built with HTML, CSS, and vanilla JavaScript. Choose a first-person corridor view or a classic overhead third-person view. The first-person view has taller barriers, a wider field of view, and a local map showing your direction and nearby chasers. First-person steering moves you one tile as soon as you choose a direction, then continues at your selected speed. Turns do not pause movement. It runs in a modern browser without package installs or a build step.
+Maze Chomp is a browser arcade game inspired by Pac-Man. Collect dots, avoid or catch chasers, and clear each maze to advance. It is a small, self-contained web project built with HTML, CSS, and vanilla JavaScript.
 
-## Run it on your device
+## Run the game
 
-### Open directly
+Open `index.html` in a current web browser. No installation, build step, server, external library, or internet connection is required. The all-time high score is stored in the browser's local storage on that device.
 
-Open `index.html` in a browser. The game works offline. Your all-time high score is saved in that browser's local storage.
-
-### Optional local web server
-
-From this folder, run:
+For a local web server, open a terminal in this folder and run:
 
 ```sh
 python3 -m http.server 8000
 ```
 
-Then open <http://localhost:8000> in your browser. Press `Ctrl+C` in the terminal to stop the server.
+Then visit <http://localhost:8000>. Python is only used for this optional static file server; the game itself is HTML, CSS, and JavaScript.
 
-## How to play
+## Controls
 
-- Move with the arrow keys or **W A S D**. On a touch screen, use the on-screen direction pad.
-- The middle-row tunnel wraps you from one side of the maze to the other.
-- Choose a maze size from 17 × 17 to 33 × 33 tiles with the Maze size slider.
-- In first-person view, use the mini-map to check your position, facing direction, and nearby chasers. Each direction press turns and moves one tile immediately; continued movement follows at your selected speed.
-- Collect the small dots for 10 points each.
-- Collect a glowing corner token to make chasers flee and become edible for 10 seconds. Eating a chaser returns it to its home corner and keeps it out for 10 seconds.
-- Use **Shoot** (or the space bar) once per level. A hit sends a chaser to its home corner and stuns it for 3 seconds. The shot is consumed even if it misses.
-- Clear the dots to advance. The maze refills, your shot renews, and the chasers get faster each level.
-- You have three lives. Reset at any time with **Reset game**.
+- Use the arrow keys or **W A S D** to move. Touch screens have an on-screen direction pad.
+- In first-person mode, a direction press immediately turns and moves one tile. Continued movement follows the speed slider.
+- Press **Space** or **Shoot** to fire the once-per-level shot.
+- Use **Reset game** to restart a run.
 
-## Settings
+## Gameplay and settings
 
-- **Number of chasers:** 1–6.
-- **Chaser behavior:** keep chasers in evenly divided patrol zones, or let them all pursue you across the maze. With three chasers, zone mode uses three separate lanes.
-- **Chase difficulty:** adjusts pursuit accuracy from Easy to Expert. During power mode, every chaser always tries to flee.
-- **Camera view:** first-person Pac-Man view or classic overhead third-person view. Your choice is saved in this browser.
-- **Player avatar:** Pac-Man, a rocket ship, or an animated running stick figure. Pac-Man continuously opens and closes its mouth. The avatar choice is saved in this browser.
-- **Your speed** and **Chaser speed:** adjustable sliders.
-- **Maze size:** adjust each side from 17 to 33 tiles.
-- **Maze design:** Classic, Mirror, Upside-down, or Mirror + upside-down.
-- **Maze color:** choose the wall color.
-- **All-time high score:** saved locally in the current browser on this device.
+- Collect the small dots for 10 points each. Clear all dots to advance to another level; the maze refills and the chasers speed up slightly.
+- You start with three lives. A collision costs one life unless a power token is active.
+- Four glowing corner tokens activate 10 seconds of power. Chasers flee and can be eaten; an eaten chaser returns to its home corner and is stunned for the rest of the power period.
+- The shoot action is available once per level. A hit sends a chaser home and stuns it briefly.
+- The middle-row tunnel wraps between the left and right edges.
+- Settings include 1–6 chasers, patrol zones or all-chase behavior, five pursuit difficulty levels, player and chaser speed sliders, four maze layouts, maze color, three player avatars, two camera views, and a maze-size slider (17–33 tiles per side).
+- Patrol mode keeps chasers in evenly divided maze zones. First-person mode shows the corridor and a mini-map; overhead mode shows the entire maze.
+- The all-time high score is saved in browser local storage, so it is specific to the browser and device used.
+
+## How the code is organized
+
+`index.html` contains the complete application:
+
+- **HTML** defines the game canvas, score/lives display, settings, buttons, and mobile controls.
+- **CSS** defines the responsive page layout and visual theme.
+- **JavaScript** generates the maze, tracks dots/tokens/lives/score/levels, moves and steers the player, updates chaser behavior, handles collisions and shooting, saves the best score, and renders both views on a canvas.
+
+There is no Java or Python game source. There are no external images or libraries. The maze uses a generated tile grid; the first-person corridor is drawn in canvas rather than using a 3D engine.
 
 ## Project files
 
-- `index.html` — complete game source (markup, styles, game logic, and drawing code).
-
-There are no external libraries, images, network calls, or build tools required. The game logic uses a tile grid; the canvas renders either an overhead board or a first-person corridor view.
+- `index.html` — full runnable game source.
+- `README.md` — project description and run guide.
+- `PROMPTS.md` — prompts from the project conversation, in order.
